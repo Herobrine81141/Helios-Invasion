@@ -1,0 +1,777 @@
+# GAME DEVELOPMENT PROMPT — 5V5 ALIEN INVASION FPS (ANDROID)
+
+I want you to create a complete **3D multiplayer 5v5 online First-Person Shooter (FPS) game for Android**. The game must support online multiplayer, allowing players from anywhere in the world to connect, join matches, and play against each other.
+
+The game revolves around two opposing teams: **The Alien Invaders** and **The Armed Humans Force**. Each team has its own characters, weapons, abilities, team colors, and objectives.
+
+I want every feature, character, weapon, ability, map detail, game mechanic, and UI element described below to be implemented as accurately as possible. Do not skip, remove, simplify, or overlook any of the specified features.
+
+---
+
+# 1. CORE GAME CONCEPT AND PLATFORM
+
+1. Create a multiplayer 5v5 online FPS shooter game.
+2. Develop the game specifically for Android devices.
+3. Support global online multiplayer so players from anywhere in the world can join and play together.
+4. Make the entire game a fully 3D first-person shooter with 3D environments, characters, weapons, animations, effects, and gameplay.
+5. The game must feature two playable teams:
+   - **Alien Invaders**
+   - **Armed Humans Force**
+
+# 2. TEAMS AND TEAM COLORS
+
+Each team must have its own recognizable color:
+
+- **Alien Invaders:** Red.
+- **Armed Humans Force:** Blue.
+
+Use these colors consistently throughout the game, including team identification, player indicators, relevant UI elements, and other team-related visual elements.
+
+# 3. GAME MODES, OBJECTIVES, AND WIN CONDITIONS
+
+The game features two opposing teams with different objectives. The Alien Invaders must either eliminate the entire Armed Humans Force or successfully complete their invasion objective. The Armed Humans Force must prevent the invasion.
+
+## 3.1. Alien Invaders — Objectives and Victory
+
+The Alien Invaders have two possible ways to win:
+
+**First objective: Eliminate the humans.**
+
+- The Alien Invaders must eliminate all members of the Armed Humans Force.
+- Once every human player has been eliminated, the Alien Invaders win the round.
+
+**Second objective: Complete the alien invasion.**
+
+- The Alien Invaders must reach one of three specific locations on the map.
+- At any of these three locations, they must plant an advanced satellite device.
+- The satellite device must look like an advanced piece of alien technology.
+- Once planted, the satellite starts a countdown.
+- The countdown represents the time remaining until alien reinforcements arrive to support the invasion.
+- If the countdown reaches zero, the alien support arrives, and the Alien Invaders win the round.
+
+**Alien victory presentation:**
+
+When the Alien Invaders successfully complete their objective:
+
+1. The sky gradually turns purple.
+2. An alien laughter sound effect plays.
+3. A voice line plays, clearly saying: **"Aliens INVADED!"**
+4. A red victory banner appears at the top of the screen.
+5. The banner must display the exact text: **"Aliens INVADED!"**
+
+The victory presentation should make it clear that the Alien Invaders have successfully conquered the location.
+
+## 3.2. Armed Humans Force — Objectives and Victory
+
+The Armed Humans Force also has two possible ways to win:
+
+**First objective: Eliminate the aliens.**
+
+- The Armed Humans Force must eliminate every member of the Alien Invaders (the red team).
+- This must happen before the aliens successfully complete their satellite objective and receive their reinforcements.
+- If all aliens are eliminated, the humans win the round.
+
+**Second objective: Destroy the satellite.**
+
+- If the Alien Invaders successfully plant their advanced satellite device, the humans can still prevent the invasion.
+- The Armed Humans Force must locate and destroy the planted satellite before its countdown finishes.
+- If the satellite is destroyed successfully, the Armed Humans Force wins the round, and the Alien Invaders lose.
+
+**Human victory presentation:**
+
+When the Armed Humans Force successfully destroys the satellite:
+
+1. An explosion sound effect plays as the satellite is destroyed.
+2. After the explosion sound finishes, another voice line plays, clearly saying: **"Humans Win!"**
+3. A blue victory banner appears at the top of the screen.
+4. The banner must display the exact text: **"Humans Win!"**
+
+The victory presentation must clearly communicate that the humans have successfully stopped the alien invasion.
+
+---
+
+# 4. WEAPON SELECTION AND WEAPON ARSENALS
+
+Both teams must have a dedicated weapon selection button that allows players to choose their weapons.
+
+Players must be able to access their respective team's weapon roster and select weapons from the available list.
+
+## 4.1. Armed Humans Force — Weapon Arsenal
+
+Create a weapon selection button for players who join the Armed Humans Force.
+
+The button must open a weapon selection interface containing the following weapons:
+
+**Pistols:**
+1. Glock-18
+2. USP-S
+3. P2000
+4. P250
+5. Dual Berettas
+6. Tec-9
+7. Five-SeveN
+8. CZ75-Auto
+9. Desert Eagle
+10. R8 Revolver
+
+**SMGs:**
+11. MAC-10
+12. MP9
+13. MP7
+14. MP5-SD
+15. UMP-45
+16. P90
+17. PP-Bizon
+
+**Rifles:**
+18. Galil AR
+19. FAMAS
+20. AK-47
+21. M4A4
+22. M4A1-S
+23. SG 553
+24. AUG
+
+**Sniper Rifles:**
+25. SSG 08
+26. AWP
+27. G3SG1
+28. SCAR-20
+
+**Shotguns:**
+29. Nova
+30. XM1014
+31. Sawed-Off
+32. MAG-7
+
+**Machine Guns:**
+33. M249
+34. Negev
+
+**Special Weapons:**
+35. Zeus x27
+
+**Knives:**
+36. CT Knife
+37. T Knife
+38. Bayonet
+39. Bowie
+40. Butterfly
+41. Classic
+42. Falchion
+43. Flip
+44. Gut
+45. Huntsman
+46. Karambit
+47. Kukri
+48. M9 Bayonet
+49. Navaja
+50. Nomad
+51. Paracord
+52. Shadow Daggers
+53. Skeleton
+54. Stiletto
+55. Survival
+56. Talon
+57. Ursus
+
+All these weapons must be available for selection by players on the Armed Humans Force team.
+
+## 4.2. Alien Invaders — Weapon Arsenal
+
+Create a separate weapon selection button for players who join the Alien Invaders.
+
+This button must open a weapon selection interface containing the following alien weapons:
+
+**Alien Pistols and Sidearms:**
+1. Skitter-3 Pulse Pistol
+2. Wraith-S Whisper Dart
+3. Vex-20 Ion Sidearm
+4. Shard-5 Disruptor
+5. Twin Mandibles
+6. Swarm-9 Spitter
+7. Piercer-7 Void Bolt
+8. Frenzy-A Mini-Ripper
+9. Nova-Magnum
+10. Star-Core Wheelgun
+
+**Alien SMGs and Automatic Weapons:**
+11. Chitter-10
+12. Zephyr-9
+13. Kestrel-7
+14. Hush-5
+15. Thumper-45
+16. Hive-90
+17. Coil-64
+
+**Alien Rifles:**
+18. Dreg-AR
+19. Tri-Burst Carbine
+20. Valkyr-47
+21. Aegis-4
+22. Aegis-1S
+23. Viper-553
+24. Hawk-X
+
+**Alien Sniper Rifles:**
+25. Wisp-08
+26. Oblivion Lance
+27. Reaper-G3
+28. Sovereign-20
+
+**Alien Shotguns:**
+29. Supernova Scatter
+30. Cluster-1014
+31. Stub-Flayer
+32. Breach-7
+
+**Alien Heavy Weapons:**
+33. Leviathan-249
+34. Cyclone-Beam
+
+**Alien Special Weapons:**
+35. Synapse-27
+
+**Alien Melee Weapons:**
+36. Vanguard Plasma Edge
+37. Marauder Bone Shiv
+38. Rail-Spike
+39. Titan Cleaver
+40. Phase-Flipper
+41. Primeval Fang
+42. Crescent Harvester
+43. Stinger Fold
+44. Ripper Hook
+45. Apex Tanto
+46. Void Talon
+47. Mantis Scythe
+48. Dread-Spike
+49. Pocket Shard
+50. Drifter Edge
+51. Tendril Wrap
+52. Twin Fangs
+53. Hollow Rib
+54. Needle-Whip
+55. Scavenger Saw
+56. Raptor Claw
+57. Brute Wedge
+
+## 4.3. Alien Weapon Mechanics and Visual Design
+
+All alien weapons must behave mechanically like their corresponding Armed Humans Force weapons.
+
+This means:
+
+- Alien weapons must have equivalent weapon functionality.
+- Their firing behavior and general weapon mechanics must match their human counterparts.
+- Their appearances must be completely different and designed around alien technology.
+- Their reload animations must look like advanced alien technology rather than ordinary human weapon reloads.
+- Their visual effects, weapon models, and animations must reinforce the alien theme.
+
+The alien weapons should function like their human counterparts while maintaining their own unique alien appearance and reload animations.
+
+---
+
+# 5. PLAYABLE CHARACTERS AND BACKSTORIES
+
+There must be five playable characters for each team, making ten playable characters in total.
+
+Each character must have a unique 3D avatar designed according to their personality, background, physical description, and story.
+
+## 5.1. Armed Humans Force — Five Characters
+
+The Armed Humans Force has the following five characters:
+
+### Character 1: Vanel
+
+- Name: Vanel.
+- Age: 32 years old.
+- Gender: Male.
+- Nationality: French.
+- Background: Vanel is an elite military commander.
+- Character design: His appearance should reflect his experience, authority, and position as an elite military commander.
+
+### Character 2: Bastawesy
+
+- Name: Bastawesy.
+- Age: 18 years old.
+- Gender: Male.
+- Nationality: Egyptian.
+- Background: Bastawesy joined the military forces fighting against the alien invasion completely by accident.
+- Character design: His appearance should reflect his young age and unusual circumstances of joining the Armed Humans Force.
+
+### Character 3: Narlos
+
+- Name: Narlos.
+- Age: 22 years old.
+- Gender: Male.
+- Nationality: American.
+- Physical description: Muscular.
+- Background: Narlos also joined the forces against the alien invasion by accident.
+- Character design: Make him visibly muscular and give him an appearance that reflects his physical strength.
+
+### Character 4: Lacy
+
+- Name: Lacy.
+- Age: 25 years old.
+- Gender: Female.
+- Nationality: Spanish.
+- Background: Lacy was previously a highly skilled assassin.
+- Special characteristic: She specializes in stealth movement.
+- Character design: Her appearance, equipment, and animations should reflect her background as a skilled stealth assassin.
+
+### Character 5: Zanfort
+
+- Name: Zanfort.
+- Gender: Male.
+- Nationality: Nigerian.
+- Physical description: Muscular.
+- Background: Zanfort has been imprisoned in Nigeria since 1983.
+- Additional background: He was both an assassin and a muscular fighter.
+- Character design: His appearance should reflect his muscular physique, assassin background, and imprisonment history.
+
+## 5.2. Alien Invaders — Five Characters
+
+The Alien Invaders have the following five playable characters:
+
+### Character 1: Nanos
+
+- Name: Nanos.
+- Species: Alien.
+- Personality: Extremely hateful toward humans.
+- Background: Nanos hates humans because they killed his son.
+- Emotional characteristics: He is constantly angry, furious, and sad.
+- Character design: His appearance and animations should communicate his anger, hatred, and sadness.
+
+### Character 2: Babas
+
+- Name: Babas.
+- Species: Alien.
+- Physical description: Muscular.
+- Character design: Give him a visibly muscular alien physique.
+
+### Character 3: Qolqas
+
+- Name: Qolqas.
+- Species: Alien.
+- Color: White.
+- Physical description: Skinny and tall.
+- Character design: Make him a tall, thin, white-colored alien.
+
+### Character 4: Zapzip
+
+- Name: Zapzip.
+- Species: Alien.
+- Physical description: Tall, with a medium-sized overall build.
+- Character design: Give him a tall appearance while maintaining a medium-sized physique.
+
+### Character 5: Sosop
+
+- Name: Sosop.
+- Species: Alien.
+- Physical description: Extremely strong physique.
+- Special characteristic: Fast movement.
+- Character design: Make him look physically powerful while emphasizing his speed and agility.
+
+---
+
+# 6. SPECIAL CHARACTER ABILITIES
+
+Every character must have their own unique special ability.
+
+**IMPORTANT:** Each ability must have its own dedicated button on the player's screen. The button must activate the ability belonging to the character selected by that player.
+
+Do not give characters the abilities of other characters. Each ability must be exclusive to its corresponding character.
+
+## 6.1. Armed Humans Force — Special Abilities
+
+### Vanel — Enemy Detection Ability
+
+Create a dedicated ability button for players who choose Vanel.
+
+When activated:
+
+1. Vanel can reveal the locations of all nearby enemy players.
+2. The enemy locations remain visible for 3 seconds.
+3. All of Vanel's teammates must also be able to see the revealed enemy locations.
+4. The ability lasts exactly 3 seconds.
+
+The purpose of this ability is to provide the entire human team with temporary information about enemy positions.
+
+### Bastawesy — Blood Sacrifice Ability
+
+Create a dedicated ability button for players who choose Bastawesy.
+
+When activated:
+
+1. Bastawesy sacrifices 15% of his own HP (blood).
+2. In exchange, he gains 30% additional weapon damage.
+3. The additional damage applies to any weapon he uses.
+4. The damage boost lasts for 20 seconds.
+5. All his teammates receive 5% of their HP back because of his sacrifice.
+
+The ability must display the sacrifice and its effects clearly.
+
+### Narlos — Blinding Light Ability
+
+Create a dedicated ability button for players who choose Narlos.
+
+When activated:
+
+1. Narlos launches a very bright ball of light into the air.
+2. The ball travels a relatively short distance and does not fly too high.
+3. Once it reaches its destination, it explodes into an extremely bright wave of light.
+4. Nearby enemies are blinded for 5 seconds.
+5. Narlos's teammates are also affected, but their blindness must be much weaker.
+6. Teammates experience this reduced blindness for 3 seconds.
+
+The visual effect must look like an intense flash of light spreading through the surrounding area.
+
+### Lacy — Invisibility and Wall-Climbing Ability
+
+Create a dedicated ability button for players who choose Lacy.
+
+When activated:
+
+1. Lacy immediately becomes invisible.
+2. She gains the ability to climb walls.
+3. Her movement speed increases by 30% compared to her original movement speed.
+4. Her weapon damage decreases by 10% compared to her original damage.
+5. The ability lasts for 30 seconds.
+
+Her invisibility, wall-climbing animations, and movement must look smooth and appropriate for a stealth-focused character.
+
+### Zanfort — Giant Transformation Ability
+
+Create a dedicated ability button for players who choose Zanfort.
+
+When activated:
+
+1. Zanfort transforms into a giant version of himself.
+2. His physical size becomes twice his original size (2x).
+3. His HP increases to five times his original HP (5x).
+4. He gains the ability to grab nearby enemy players.
+5. After grabbing an enemy, he can throw that enemy toward other enemies, dealing 30% HP damage.
+6. Alternatively, he can throw grabbed enemies in a way that eliminates them instantly.
+7. The ability lasts for 1 minute.
+
+The transformation must visibly increase Zanfort's size, and his grabbing and throwing animations must reflect his increased strength.
+
+## 6.2. Alien Invaders — Special Abilities
+
+### Nanos — Microscopic Swarm Transformation
+
+Create a dedicated ability button for players who choose Nanos.
+
+When activated:
+
+1. Nanos splits into a tiny swarm of microscopic particles.
+2. His swarm form lasts for 4 seconds.
+3. While in swarm form, he becomes completely immune to incoming damage.
+4. He can pass through enemy shields and narrow gaps.
+5. He cannot shoot or deal any damage while transformed into the swarm.
+6. After 4 seconds, he reforms behind enemies.
+7. After reforming, his movement speed increases by 20%.
+8. This additional movement speed lasts for 5 seconds.
+
+The transformation and reformation must have distinctive alien particle effects.
+
+### Babas — Gravity Slam Ability
+
+Create a dedicated ability button for players who choose Babas.
+
+When activated:
+
+1. Babas inflates his body while airborne.
+2. His density doubles during the transformation.
+3. He then slams down onto the ground.
+4. Upon landing, he creates a powerful gravity shockwave.
+5. The shockwave knocks back nearby enemies.
+6. Enemies hit by the shockwave lose 20% of their HP.
+7. Enemies are stunned for 3 seconds.
+8. After landing, Babas experiences a 25% movement speed reduction.
+9. This movement penalty lasts for 2 seconds because of the heavy impact.
+
+The ability must feature a powerful landing animation and a visible gravity shockwave spreading across the ground.
+
+### Qolqas — Thorn Armor Ability
+
+Create a dedicated ability button for players who choose Qolqas.
+
+When activated:
+
+1. Qolqas rapidly grows a tough, bumpy thorn shell around his body.
+2. The shell absorbs 40% of all incoming damage.
+3. The shell reflects 25% of incoming damage back at whoever attacks him.
+4. The reflected damage takes the form of stinging biological toxins (biotoxins).
+5. The ability lasts for 15 seconds.
+6. While the shell is active, Qolqas's movement speed decreases by 15% because of the additional armor weight.
+
+The shell must look organic, dangerous, and alien-like.
+
+### Zapzip — Static Teleportation Ability
+
+Create a dedicated ability button for players who choose Zapzip.
+
+When activated:
+
+1. Zapzip fires a small static electricity bolt forward.
+2. He instantly teleports to the location where the bolt lands.
+3. After teleporting, he leaves behind a crackling lightning trail.
+4. The lightning trail remains for 6 seconds.
+5. Enemies who cross the trail are jolted.
+6. The lightning deals 10% damage to their HP.
+7. Affected enemies have their movement speed reduced by 30%.
+8. The movement speed reduction lasts for 3 seconds.
+
+The teleportation, electrical effects, and lightning trail must look like advanced alien technology.
+
+### Sosop — Bio-Siphon Ability
+
+Create a dedicated ability button for players who choose Sosop.
+
+When activated:
+
+1. Sosop locks a glowing biological siphon tether onto the nearest enemy within medium range.
+2. The tether remains connected for 8 seconds.
+3. While connected, it drains 5% of the enemy's HP every second.
+4. The drained energy is transferred to Sosop to restore his own HP.
+5. The ability also automatically refills 50% of Sosop's weapon magazine.
+6. If the enemy moves too far away, the tether breaks immediately.
+7. If the enemy moves behind a solid wall, the tether also breaks immediately.
+
+The tether must look like a glowing biological energy connection between Sosop and his target.
+
+---
+
+# 7. GAME MAP — OUTPOST HELIOS
+
+Create a detailed 3D multiplayer map named:
+
+**OUTPOST HELIOS**
+
+The map is a desert research station divided into several interconnected areas.
+
+The overall environment must feature a desert atmosphere, futuristic research facilities, military structures, alien invasion elements, and different combat environments.
+
+## 7.1. Main Map Layout
+
+The map must contain:
+
+1. An **Alien Drop Zone**, located in a canyon.
+2. A **Human Command Bunker**, serving as the human military base.
+3. A sunken **Middle Courtyard**, connecting the main sections of the map.
+4. Narrow **Maintenance Tunnels**, connecting different areas and providing alternative routes.
+5. Three specific invasion locations where the Alien Invaders can complete their objective.
+
+The three invasion locations must be:
+
+- Site A — The Solar Array.
+- Site B — The Bio-Core Lab.
+- Site C — The Cargo Hangar.
+
+## 7.2. Site A — The Solar Array
+
+Design Site A as an elevated, open courtyard.
+
+The location must contain:
+
+- Giant solar panels.
+- Glass catwalks.
+- An elevated courtyard layout.
+- A Central Control Pylon.
+
+**Alien objective:**
+
+The Alien Invaders must plant their advanced pulse beacon at the Central Control Pylon.
+
+The area should feel like an advanced outdoor solar energy research facility.
+
+## 7.3. Site B — The Bio-Core Lab
+
+Design Site B as a tight, indoor, circular containment chamber.
+
+The location must contain:
+
+- A circular laboratory layout.
+- Glass containment tubes.
+- Heavy blast doors.
+- A Main Power Core.
+
+**Alien objective:**
+
+The Alien Invaders must infect the Main Power Core.
+
+The area should look like a futuristic biological research laboratory with advanced containment technology.
+
+## 7.4. Site C — The Cargo Hangar
+
+Design Site C as a large, vertical industrial bay.
+
+The location must contain:
+
+- Stacked shipping containers.
+- A parked transport dropship.
+- An upper crane walkway.
+- A loading ramp.
+- A Supply Beacon located beneath the ramp.
+
+**Alien objective:**
+
+The Alien Invaders must seize the Supply Beacon beneath the ramp.
+
+The environment should look like a large industrial cargo facility with multiple vertical levels and alien invasion elements.
+
+---
+
+# 8. MAIN MENU, USER INTERFACE, AND PLAYER SYSTEMS
+
+After completing the game world, characters, weapons, abilities, and map, create the main menu UI that players see before entering a match.
+
+The interface must be visually appealing, functional, and appropriate for a modern 3D Android FPS game.
+
+## 8.1. Start the Match Button
+
+Create a green button positioned in the bottom-left corner of the screen.
+
+The button must display the exact text:
+
+**"Start the match"**
+
+When pressed, it should allow the player to proceed toward joining a match.
+
+## 8.2. Settings Menu
+
+Create a settings icon that opens the game's settings interface.
+
+The settings menu must contain the following categories:
+
+1. **Graphics**
+2. **Crosshair**
+3. **Controls**
+4. **Sensitivity**
+5. **General**
+
+Each category must allow the player to adjust its corresponding settings.
+
+## 8.3. Global Chat System
+
+Create a chat box positioned directly above the **"Start the match"** button.
+
+The chat system must:
+
+- Allow players to communicate with people from anywhere in the world.
+- Support global communication between players.
+- Display messages in a chat interface.
+- Be accessible from the main menu before joining a match.
+
+## 8.4. Player Profile System
+
+Create a player profile system.
+
+The profile must:
+
+1. Allow players to sign in using their Google accounts.
+2. Give every player a personal profile.
+3. Allow players to change their display name.
+4. Restrict display-name changes to once every 7 days (once every week).
+
+The weekly name-change restriction must be enforced by the game.
+
+## 8.5. Player Level and Progression System
+
+Create a complete player leveling system.
+
+Requirements:
+
+1. The maximum player level must be **80**.
+2. Players must be able to progress through the levels.
+3. Every successive level must require more effort and experience than the previous level.
+4. The difficulty of leveling up must progressively increase.
+5. Level 80 must be the maximum level, and players must not be able to progress beyond it.
+
+---
+
+# 9. COMPLETE FEATURE REQUIREMENTS
+
+The following checklist contains every major feature that must be included in the finished game.
+
+1. A multiplayer 5v5 online FPS shooter game.
+2. Built specifically for Android.
+3. Supports global online multiplayer so players from anywhere in the world can join.
+4. Full 3D first-person shooter (FPS) graphics and gameplay.
+5. Two playable teams: **Alien Invaders** and **Armed Humans Force**.
+6. Alien Invaders use red as their team color.
+7. Armed Humans Force use blue as their team color.
+8. Aliens can win by eliminating all members of the Armed Humans Force.
+9. Aliens can also win by reaching one of three specific locations and planting an advanced satellite device.
+10. The planted satellite starts a countdown until alien support arrives.
+11. When the countdown finishes and alien support arrives, the round ends with the sky turning purple.
+12. An alien laughter sound effect plays.
+13. A voice line plays saying **"Aliens INVADED!"**
+14. A red banner appears at the top of the screen displaying **"Aliens INVADED!"**
+15. Humans can win by eliminating all Alien Invaders (the red team) before they complete their objective and receive support.
+16. Humans can also win by destroying the planted advanced satellite device before its countdown finishes.
+17. When humans destroy the satellite and win, an explosion sound effect plays.
+18. After the explosion ends, a voice line plays saying **"Humans Win!"**
+19. A blue banner appears at the top of the screen displaying **"Humans Win!"**
+20. A weapon selection button for Armed Humans Force players to choose from their weapon roster.
+21. Armed Humans Force weapon roster: **Glock-18, USP-S, P2000, P250, Dual Berettas, Tec-9, Five-SeveN, CZ75-Auto, Desert Eagle, R8 Revolver, MAC-10, MP9, MP7, MP5-SD, UMP-45, P90, PP-Bizon, Galil AR, FAMAS, AK-47, M4A4, M4A1-S, SG 553, AUG, SSG 08, AWP, G3SG1, SCAR-20, Nova, XM1014, Sawed-Off, MAG-7, M249, Negev, Zeus x27, CT Knife, T Knife, Bayonet, Bowie, Butterfly, Classic, Falchion, Flip, Gut, Huntsman, Karambit, Kukri, M9 Bayonet, Navaja, Nomad, Paracord, Shadow Daggers, Skeleton, Stiletto, Survival, Talon, Ursus.**
+22. A separate weapon selection button for Alien Invaders players.
+23. Alien Invaders weapon roster: **Skitter-3 Pulse Pistol, Wraith-S Whisper Dart, Vex-20 Ion Sidearm, Shard-5 Disruptor, Twin Mandibles, Swarm-9 Spitter, Piercer-7 Void Bolt, Frenzy-A Mini-Ripper, Nova-Magnum, Star-Core Wheelgun, Chitter-10, Zephyr-9, Kestrel-7, Hush-5, Thumper-45, Hive-90, Coil-64, Dreg-AR, Tri-Burst Carbine, Valkyr-47, Aegis-4, Aegis-1S, Viper-553, Hawk-X, Wisp-08, Oblivion Lance, Reaper-G3, Sovereign-20, Supernova Scatter, Cluster-1014, Stub-Flayer, Breach-7, Leviathan-249, Cyclone-Beam, Synapse-27, Vanguard Plasma Edge, Marauder Bone Shiv, Rail-Spike, Titan Cleaver, Phase-Flipper, Primeval Fang, Crescent Harvester, Stinger Fold, Ripper Hook, Apex Tanto, Void Talon, Mantis Scythe, Dread-Spike, Pocket Shard, Drifter Edge, Tendril Wrap, Twin Fangs, Hollow Rib, Needle-Whip, Scavenger Saw, Raptor Claw, Brute Wedge.**
+24. Alien weapons must perform mechanically like their corresponding human weapon counterparts.
+25. Alien weapons must feature different visuals and alien-technology-inspired reload animations.
+26. Five playable Armed Humans Force characters: **Vanel, Bastawesy, Narlos, Lacy, and Zanfort**.
+27. Each character must have a 3D avatar designed according to their background and story.
+28. Vanel: A 32-year-old French male who is an elite military commander.
+29. Bastawesy: An 18-year-old Egyptian male who accidentally joined the forces fighting against the alien invasion.
+30. Narlos: A 22-year-old muscular American male who also accidentally joined the forces.
+31. Lacy: A 25-year-old Spanish female who was a highly skilled assassin specializing in stealth movement.
+32. Zanfort: A muscular Nigerian male assassin who has been imprisoned in Nigeria since 1983.
+33. Five playable Alien Invaders characters: **Nanos, Babas, Qolqas, Zapzip, and Sosop**.
+34. Nanos: An alien who deeply hates humans because they killed his son; he is always angry, furious, and sad.
+35. Babas: A muscular alien.
+36. Qolqas: A white, skinny, and tall alien.
+37. Zapzip: A tall alien with a medium-sized overall build.
+38. Sosop: An alien with an extremely strong physique and fast movement.
+39. Vanel's ability: Reveals enemy locations to himself and all teammates for 3 seconds.
+40. Bastawesy's ability: Sacrifices 15% of his HP to gain 30% additional weapon damage for 20 seconds, while restoring 5% HP to each teammate.
+41. Narlos's ability: Launches a short-range ball of bright light into the air, which explodes into a blinding wave, blinding enemies for 5 seconds and teammates slightly for 3 seconds.
+42. Lacy's ability: Grants invisibility, wall-climbing, and 30% additional movement speed while reducing her weapon damage by 10%, lasting 30 seconds.
+43. Zanfort's ability: Transforms him into a giant twice his original size, increases his HP to five times its original value, and allows him to grab and throw enemies, dealing 30% HP damage or eliminating them instantly. The transformation lasts 1 minute.
+44. Nanos's ability: Transforms him into a microscopic swarm for 4 seconds, making him immune to damage and allowing him to pass through shields and tight gaps. He cannot shoot or deal damage in this form. After reforming behind enemies, he gains 20% additional movement speed for 5 seconds.
+45. Babas's ability: Inflates and doubles his density in mid-air before slamming down to create a gravity shockwave that knocks back nearby enemies, deals 20% HP damage, and stuns them for 3 seconds. He then experiences a 25% movement speed reduction for 2 seconds.
+46. Qolqas's ability: Grows a thorn shell that absorbs 40% of incoming damage and reflects 25% of that damage back as biological toxins. The ability lasts 15 seconds and reduces his movement speed by 15%.
+47. Zapzip's ability: Fires a static bolt and teleports to its landing location, leaving behind a lightning trail for 6 seconds. Enemies crossing the trail receive 10% HP damage and have their movement speed reduced by 30% for 3 seconds.
+48. Sosop's ability: Connects a biological siphon tether to the nearest enemy within medium range for 8 seconds, draining 5% of their HP per second, restoring his own HP, and automatically refilling 50% of his weapon magazine. The tether breaks if the enemy moves too far away or behind a solid wall.
+49. The map must be named **Outpost Helios** and take place in a desert research station.
+50. The map must be divided between an **Alien Drop Zone** canyon and a **Human Command Bunker**.
+51. The two main areas must be connected through a sunken **Middle Courtyard** and narrow **Maintenance Tunnels**.
+52. The map must contain three invasion locations: **Site A, Site B, and Site C**.
+53. Site A — The Solar Array: An elevated open courtyard with giant solar panels and glass catwalks, where aliens plant a pulse beacon at the Central Control Pylon.
+54. Site B — The Bio-Core Lab: A tight indoor circular containment chamber with glass tubes and heavy blast doors, where aliens infect the Main Power Core.
+55. Site C — The Cargo Hangar: A vertical industrial bay with stacked shipping containers, a parked transport dropship, and an upper crane walkway, where aliens seize the Supply Beacon beneath the ramp.
+56. A green **"Start the match"** button in the bottom-left corner of the main menu.
+57. A settings icon that opens settings for **Graphics, Crosshair, Controls, Sensitivity, and General**.
+58. A global chat box positioned directly above the **"Start the match"** button, allowing players to communicate with people worldwide.
+59. A player profile system that supports **Sign in with Google**.
+60. Players can change their display names once every 7 days.
+61. A complete player progression system with a maximum level of **80**, where every successive level requires progressively more experience and effort.
+
+---
+
+# 10. FINAL DEVELOPMENT REQUIREMENTS
+
+The finished game must bring together all the systems described above into one complete, playable experience.
+
+Every character must have their own appearance, animations, abilities, and dedicated ability button.
+
+Every team must have its own weapon selection interface and complete weapon roster.
+
+The map must contain all three invasion sites and the specified structures, environments, and objectives.
+
+The victory conditions must work correctly for both teams, including their respective victory animations, sounds, voice lines, and banners.
+
+The main menu must contain all the specified interface elements, including the start button, settings, global chat, player profiles, Google sign-in, weekly name changes, and the level progression system.
+
+**IMPORTANT: Do not remove any of the characters, weapons, abilities, map locations, objectives, UI elements, or other features listed in this prompt. Every numbered requirement is part of the intended game design and must be preserved.**

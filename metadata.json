@@ -1,0 +1,6 @@
+{
+  "name": "Helios Invasion",
+  "description": "5v5 Alien Invasion 3D FPS set on Outpost Helios with Alien Invaders vs Armed Humans Force, global multiplayer, chat, profiles, and level 80 progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

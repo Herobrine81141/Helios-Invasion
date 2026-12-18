@@ -1,0 +1,129 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private player profile with Google account info, level 1-80 progression, stats, and 7-day display name change cooldown.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner." },
+        "displayName": { "type": "string", "description": "Player display name (3-24 chars). Changeable once every 7 days." },
+        "email": { "type": "string", "description": "Optional account email (PII, owner-only read)." },
+        "photoUrl": { "type": "string", "description": "Optional Google profile photo URL." },
+        "level": { "type": "integer", "description": "Player level, strictly between 1 and 80." },
+        "xp": { "type": "integer", "description": "Cumulative XP earned toward level progression." },
+        "wins": { "type": "integer", "description": "Total matches won." },
+        "losses": { "type": "integer", "description": "Total matches lost." },
+        "eliminations": { "type": "integer", "description": "Total enemy eliminations." },
+        "preferredTeam": { "type": "string", "enum": ["humans", "aliens"], "description": "Default team faction." },
+        "preferredCharacterId": { "type": "string", "description": "Default selected character ID." },
+        "preferredHumanWeaponId": { "type": "string", "description": "Selected Armed Humans Force weapon ID." },
+        "preferredAlienWeaponId": { "type": "string", "description": "Selected Alien Invaders weapon ID." },
+        "lastNameChangeAt": { "type": "string", "format": "date-time", "description": "Server timestamp of the last display name change for 7-day cooldown." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "displayName", "level", "xp", "wins", "losses", "eliminations", "preferredTeam", "createdAt", "updatedAt"]
+    },
+    "PublicProfile": {
+      "title": "PublicProfile",
+      "description": "Public non-PII player card visible to signed-in players.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Player Firebase Auth UID." },
+        "displayName": { "type": "string", "description": "Player public display name." },
+        "level": { "type": "integer", "description": "Player level (1-80)." },
+        "preferredTeam": { "type": "string", "enum": ["humans", "aliens"] },
+        "wins": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "displayName", "level", "preferredTeam", "wins", "updatedAt"]
+    },
+    "GlobalChatMessage": {
+      "title": "GlobalChatMessage",
+      "description": "Worldwide chat message displayed above Start the match button.",
+      "type": "object",
+      "properties": {
+        "scope": { "type": "string", "enum": ["global"], "description": "Always global for worldwide chat listing." },
+        "userId": { "type": "string", "description": "Author Firebase Auth UID." },
+        "senderName": { "type": "string", "description": "Author display name." },
+        "senderLevel": { "type": "integer", "description": "Author level (1-80)." },
+        "team": { "type": "string", "enum": ["humans", "aliens"] },
+        "text": { "type": "string", "description": "Message body (1-240 chars)." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp." }
+      },
+      "required": ["scope", "userId", "senderName", "senderLevel", "team", "text", "createdAt"]
+    },
+    "MatchRoom": {
+      "title": "MatchRoom",
+      "description": "Online 5v5 multiplayer match on Outpost Helios.",
+      "type": "object",
+      "properties": {
+        "hostId": { "type": "string" },
+        "publicMatch": { "type": "boolean" },
+        "mapName": { "type": "string", "enum": ["Outpost Helios"] },
+        "status": { "type": "string", "enum": ["waiting", "active", "aliens_win", "humans_win"] },
+        "satelliteState": { "type": "string", "enum": ["none", "planted", "destroyed", "detonated"] },
+        "satelliteSite": { "type": "string", "enum": ["", "A", "B", "C"] },
+        "satellitePlantTimeMs": { "type": "integer" },
+        "winnerTeam": { "type": "string", "enum": ["", "humans", "aliens"] },
+        "winReason": { "type": "string" },
+        "region": { "type": "string" },
+        "memberUids": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["hostId", "publicMatch", "mapName", "status", "satelliteState", "satelliteSite", "memberUids", "createdAt", "updatedAt"]
+    },
+    "MatchPlayer": {
+      "title": "MatchPlayer",
+      "description": "Real-time player state inside an Outpost Helios 5v5 match.",
+      "type": "object",
+      "properties": {
+        "matchId": { "type": "string" },
+        "matchVisibility": { "type": "string", "enum": ["public"] },
+        "userId": { "type": "string" },
+        "displayName": { "type": "string" },
+        "level": { "type": "integer" },
+        "team": { "type": "string", "enum": ["humans", "aliens"] },
+        "characterId": { "type": "string" },
+        "weaponId": { "type": "string" },
+        "hp": { "type": "integer" },
+        "maxHp": { "type": "integer" },
+        "alive": { "type": "boolean" },
+        "posX": { "type": "number" },
+        "posY": { "type": "number" },
+        "posZ": { "type": "number" },
+        "yaw": { "type": "number" },
+        "pitch": { "type": "number" },
+        "abilityActive": { "type": "boolean" },
+        "kills": { "type": "integer" },
+        "deaths": { "type": "integer" },
+        "botControlled": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["matchId", "matchVisibility", "userId", "displayName", "team", "characterId", "weaponId", "hp", "maxHp", "alive", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private owner-only profile containing Google email, level 1-80 progression, and 7-day name change timestamp."
+    },
+    "/public_profiles/{userId}": {
+      "schema": { "$ref": "#/entities/PublicProfile" },
+      "description": "Non-PII player profile visible to signed-in players for lobby cards and rankings."
+    },
+    "/global_chat/{messageId}": {
+      "schema": { "$ref": "#/entities/GlobalChatMessage" },
+      "description": "Worldwide chat messages visible to all signed-in players on the main menu."
+    },
+    "/matches/{matchId}": {
+      "schema": { "$ref": "#/entities/MatchRoom" },
+      "description": "Global online 5v5 match rooms hosted on Outpost Helios."
+    },
+    "/matches/{matchId}/players/{playerId}": {
+      "schema": { "$ref": "#/entities/MatchPlayer" },
+      "description": "Live state of up to 10 combatants in a 5v5 Outpost Helios match."
+    }
+  }
+}
